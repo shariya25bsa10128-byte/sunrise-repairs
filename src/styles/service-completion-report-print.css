@@ -1,0 +1,55 @@
+
+@page {
+  size: A4;
+  margin: 14mm;
+}
+
+@media print {
+  body * {
+    visibility: hidden !important;
+  }
+
+  .service-completion-report,
+  .service-completion-report * {
+    visibility: visible !important;
+  }
+
+  .service-completion-report {
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    background: #fff !important;
+    color: #202b3d !important;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .completion-report-print {
+    display: none !important;
+  }
+
+  .completion-report-section,
+  .completion-report-overview,
+  .completion-report-banner,
+  .completion-report-cost {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .completion-report-heading {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  .completion-report-notes,
+  .completion-report-overview > div {
+    background: #fff !important;
+  }
+}

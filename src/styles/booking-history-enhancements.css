@@ -1,0 +1,504 @@
+
+/* =========================================
+   SUNRISE REPAIRS — BOOKING HISTORY
+   PERMANENT MIDNIGHT ORANGE DARK THEME
+========================================= */
+
+/* Statistics */
+
+.history-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 24px 0;
+}
+
+.history-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  padding: 17px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  box-shadow: var(--shadow-card);
+}
+
+.history-stat-icon {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+}
+
+.stat-total-icon {
+  color: #91a6ff;
+  background: #252e4a;
+}
+
+.stat-confirmed-icon {
+  color: #45c995;
+  background: #19382f;
+}
+
+.stat-cancelled-icon {
+  color: #ff7777;
+  background: #3b2225;
+}
+
+.history-stat-card strong {
+  display: block;
+  color: var(--text);
+  font-size: 23px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.history-stat-card span {
+  display: block;
+  margin-top: 4px;
+  color: var(--text-muted);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Search and sorting */
+
+.history-toolbar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.history-search-wrapper,
+.history-sort-wrapper {
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 14px;
+  color: var(--text-muted);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.history-search-wrapper:focus-within,
+.history-sort-wrapper:focus-within {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px var(--focus-ring);
+}
+
+.history-search-wrapper input {
+  width: 100%;
+  min-width: 0;
+  height: 44px;
+  color: var(--text);
+  background: transparent;
+  border: none;
+  outline: none;
+  font: inherit;
+  font-size: 13px;
+}
+
+.history-search-wrapper input::placeholder {
+  color: var(--text-soft);
+}
+
+.history-search-clear {
+  display: grid;
+  place-items: center;
+  padding: 5px;
+  color: var(--text-muted);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.history-sort-wrapper {
+  min-width: 155px;
+}
+
+.history-sort-wrapper select {
+  width: 100%;
+  color: var(--text);
+  background: var(--surface);
+  border: none;
+  outline: none;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Filters */
+
+.history-filter-section {
+  margin-bottom: 20px;
+}
+
+.history-filter-label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 11px;
+  color: var(--text-muted);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.history-filter-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.history-filter-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 14px;
+  color: var(--text-muted);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 30px;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.history-filter-tab:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.history-filter-tab span {
+  min-width: 21px;
+  height: 21px;
+  display: grid;
+  place-items: center;
+  padding: 0 5px;
+  color: var(--text-muted);
+  background: var(--surface-secondary);
+  border-radius: 20px;
+  font-size: 11px;
+}
+
+.history-filter-tab.filter-active {
+  color: var(--color-primary);
+  background: var(--color-primary-soft);
+  border-color: var(--color-primary);
+}
+
+.history-filter-tab.filter-active span {
+  color: var(--color-primary);
+  background: #49301e;
+}
+
+/* Results */
+
+.history-results-label {
+  margin-bottom: 13px;
+  color: var(--text-muted);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.history-filter-empty {
+  margin-top: 10px;
+  padding: 42px 20px;
+  background: var(--surface);
+  border: 1px dashed var(--border);
+  border-radius: 16px;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+.history-reset-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  margin-top: 15px;
+  padding: 10px 16px;
+  color: var(--color-primary);
+  background: var(--color-primary-soft);
+  border: 1px solid var(--color-primary);
+  border-radius: 9px;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.history-reset-button:hover {
+  background: #49301e;
+}
+
+/* Action buttons */
+
+.history-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 14px;
+}
+
+.history-card-actions button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 9px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface-secondary);
+  color: var(--text);
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.history-card-actions button:hover {
+  transform: translateY(-1px);
+  border-color: var(--color-primary);
+}
+
+.history-complete-button {
+  border-color: #28644e !important;
+  background: #19382f !important;
+  color: #45c995 !important;
+}
+
+.history-reschedule-button {
+  border-color: #414c78 !important;
+  background: #252e4a !important;
+  color: #a5b4fc !important;
+}
+
+.history-completed-message {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+  padding: 10px;
+  border-radius: 8px;
+  background: var(--color-success-soft);
+  color: var(--color-success);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* Rescheduling panel */
+
+.history-reschedule-panel {
+  margin-top: 15px;
+  padding: 15px;
+  border: 1px solid #414c78;
+  border-radius: 12px;
+  background: #1d2333;
+}
+
+.history-reschedule-heading,
+.history-reschedule-heading > div {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.history-reschedule-heading {
+  justify-content: space-between;
+  color: #a5b4fc;
+}
+
+.history-reschedule-heading strong {
+  font-size: 13px;
+}
+
+.history-panel-close {
+  display: grid;
+  place-items: center;
+  padding: 5px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.history-reschedule-description {
+  margin: 9px 0 14px;
+  color: var(--text-muted);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.history-reschedule-date-group {
+  margin-bottom: 13px;
+}
+
+.history-reschedule-date-group > strong {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--text);
+  font-size: 12px;
+}
+
+.history-reschedule-slot-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.history-reschedule-slot {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface-secondary);
+  color: var(--text-muted);
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.history-reschedule-slot.selected {
+  border-color: var(--color-primary);
+  background: var(--color-primary-soft);
+  color: var(--color-primary);
+}
+
+.history-reschedule-empty,
+.history-reschedule-message {
+  color: var(--color-warning);
+  font-size: 11px;
+}
+
+.history-reschedule-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 15px;
+}
+
+.history-reschedule-actions button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 9px 12px;
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.history-reschedule-cancel {
+  border: 1px solid var(--border);
+  background: var(--surface-secondary);
+  color: var(--text);
+}
+
+.history-reschedule-confirm {
+  border: 1px solid var(--color-primary);
+  background: var(--color-primary);
+  color: #171717;
+}
+
+.history-reschedule-confirm:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+  .history-stats-grid {
+    gap: 8px;
+  }
+
+  .history-stat-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 9px;
+    padding: 12px;
+  }
+
+  .history-stat-icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .history-stat-card strong {
+    font-size: 20px;
+  }
+
+  .history-stat-card span {
+    font-size: 11px;
+  }
+
+  .history-toolbar {
+    grid-template-columns: 1fr;
+  }
+
+  .history-sort-wrapper {
+    min-height: 44px;
+  }
+
+  .history-filter-tabs {
+    gap: 7px;
+  }
+
+  .history-filter-tab {
+    padding: 8px 11px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 360px) {
+  .history-stat-card {
+    padding: 9px;
+  }
+
+  .history-stat-card strong {
+    font-size: 18px;
+  }
+
+  .history-stat-card span {
+    font-size: 10px;
+  }
+
+  .history-filter-tabs {
+    gap: 5px;
+  }
+
+  .history-filter-tab {
+    gap: 5px;
+    padding: 7px 9px;
+  }
+}
+
+@media (max-width: 420px) {
+  .history-card-actions button {
+    flex: 1 1 100%;
+  }
+
+  .history-reschedule-actions button {
+    flex: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .history-filter-tab,
+  .history-card-actions button {
+    transition: none;
+  }
+}

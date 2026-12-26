@@ -1,0 +1,276 @@
+
+/* =========================================
+   SUNRISE REPAIRS — LIVE BOOKING SUMMARY
+   PERMANENT DARK THEME
+========================================= */
+
+.live-summary {
+  width: 100%;
+  padding: 25px;
+  background: var(--color-surface);
+  color: var(--text);
+  border: 1px solid var(--color-border);
+  border-radius: 21px;
+  box-shadow: var(--shadow-card);
+}
+
+.live-summary-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 25px;
+}
+
+.live-summary-icon {
+  width: 49px;
+  height: 49px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  color: var(--color-primary);
+  background: var(--color-primary-soft);
+  border-radius: 15px;
+}
+
+.summary-eyebrow {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--color-primary);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.live-summary-header h3 {
+  margin: 0;
+  color: var(--text);
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.summary-progress-info {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.summary-progress-info strong {
+  color: var(--color-primary);
+}
+
+.summary-progress-track {
+  height: 7px;
+  overflow: hidden;
+  background: var(--color-surface-secondary);
+  border-radius: 20px;
+  margin-bottom: 22px;
+}
+
+.summary-progress-fill {
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    var(--color-primary-dark),
+    var(--color-primary)
+  );
+  border-radius: inherit;
+  transition: width 250ms ease;
+}
+
+.summary-details {
+  display: grid;
+  gap: 18px;
+}
+
+.summary-detail-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.summary-detail-icon {
+  width: 37px;
+  height: 37px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  color: var(--color-primary);
+  background: var(--color-primary-soft);
+  border-radius: 11px;
+}
+
+.summary-detail-copy {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.summary-detail-copy span {
+  color: var(--text-muted);
+  font-size: 11px;
+}
+
+.summary-detail-copy strong {
+  color: var(--text);
+  font-size: 13px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.summary-complete-icon {
+  color: var(--color-success);
+  flex-shrink: 0;
+}
+
+.summary-pending-icon {
+  color: var(--text-soft);
+  flex-shrink: 0;
+}
+
+.summary-divider {
+  height: 1px;
+  background: var(--color-border);
+  margin: 22px 0;
+}
+
+.summary-price-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 17px;
+}
+
+.summary-price-heading strong {
+  color: var(--text);
+  font-size: 14px;
+}
+
+.summary-price-heading span {
+  color: var(--text-muted);
+  font-size: 10px;
+}
+
+.summary-price-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 13px 0;
+  font-size: 13px;
+}
+
+.summary-price-row span {
+  color: var(--text-muted);
+}
+
+.summary-price-row strong {
+  color: var(--text);
+  font-weight: 700;
+}
+
+.summary-total-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.summary-total-row > div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.summary-total-row > div strong {
+  color: var(--text);
+  font-size: 15px;
+}
+
+.summary-total-row > div span {
+  color: var(--text-muted);
+  font-size: 10px;
+}
+
+.summary-total-amount {
+  color: var(--color-primary);
+  font-family: "Manrope", sans-serif;
+  font-size: 27px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.summary-next-step,
+.summary-ready {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  padding: 13px;
+  margin-top: 22px;
+  border-radius: 12px;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.summary-next-step {
+  color: var(--color-primary-dark);
+  background: var(--color-primary-soft);
+}
+
+.summary-next-step svg,
+.summary-ready svg {
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.summary-next-step p {
+  margin: 0;
+}
+
+.summary-ready {
+  color: var(--color-success);
+  background: var(--color-success-soft);
+}
+
+.summary-security-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  padding-top: 18px;
+  margin-top: 18px;
+  border-top: 1px solid var(--color-border);
+  color: var(--text-muted);
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.summary-security-note svg {
+  flex-shrink: 0;
+  color: var(--color-success);
+}
+
+/* Mobile refinement */
+
+@media (max-width: 600px) {
+  .live-summary {
+    padding: 19px;
+    border-radius: 17px;
+  }
+
+  .live-summary-header {
+    margin-bottom: 21px;
+  }
+
+  .live-summary-header h3 {
+    font-size: 17px;
+  }
+
+  .summary-total-amount {
+    font-size: 24px;
+  }
+}

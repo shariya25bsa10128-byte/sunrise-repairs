@@ -1,0 +1,450 @@
+
+/* =========================================
+   SUNRISE REPAIRS — MOBILE REFINEMENTS
+   Dedicated responsive and accessibility layer
+========================================= */
+
+/* Prevent accidental horizontal scrolling */
+
+html,
+body,
+#root {
+  width: 100%;
+  min-width: 320px;
+  overflow-x: clip;
+}
+
+.app-shell,
+.booking-page,
+.booking-layout,
+.booking-main,
+.booking-sidebar {
+  min-width: 0;
+  max-width: 100%;
+}
+
+/* Consistent keyboard focus */
+
+.service-card:focus-visible,
+.date-card:focus-visible,
+.slot-card:focus-visible,
+button:focus-visible,
+.history-details-button:focus-visible {
+  outline: 3px solid rgba(64, 88, 219, 0.45);
+  outline-offset: 3px;
+}
+
+/* Tablet refinement */
+
+@media (max-width: 900px) {
+  .booking-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .booking-sidebar {
+    order: 0;
+  }
+
+  .sidebar-sticky {
+    position: static;
+  }
+
+  .booking-summary {
+    width: 100%;
+  }
+}
+
+/* Mobile refinement */
+
+@media (max-width: 600px) {
+  .container {
+    width: min(100% - 28px, 100%);
+  }
+
+  .header-inner {
+    gap: 8px;
+  }
+
+  .brand {
+    min-width: 0;
+    gap: 8px;
+  }
+
+  .brand-copy {
+    min-width: 0;
+  }
+
+  .brand-name {
+    font-size: 18px;
+  }
+
+  .brand-caption {
+    font-size: 8px;
+    letter-spacing: 0.8px;
+  }
+
+  .header-location {
+    white-space: nowrap;
+  }
+
+  .booking-page {
+    padding-top: 17px;
+    padding-bottom: 32px;
+  }
+
+  .hero-section {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .hero-copy {
+    min-width: 0;
+  }
+
+  .hero-trust {
+    flex-wrap: wrap;
+  }
+
+  .booking-section {
+    min-width: 0;
+    padding: 19px 15px;
+  }
+
+  .section-heading {
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .section-heading > div:first-child {
+    min-width: 0;
+  }
+
+  .section-heading h2 {
+    line-height: 1.35;
+  }
+
+  .section-heading p {
+    overflow-wrap: anywhere;
+  }
+
+  .section-step {
+    flex-shrink: 0;
+  }
+
+  /* Service selection */
+
+  .service-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .service-card {
+    min-width: 0;
+    min-height: 145px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 9px;
+    padding: 13px 11px;
+  }
+
+  .service-card-content {
+    width: 100%;
+    padding-right: 0;
+  }
+
+  .service-name {
+    overflow-wrap: anywhere;
+  }
+
+  .service-description {
+    font-size: 10px;
+  }
+
+  .service-check {
+    top: 9px;
+    right: 9px;
+  }
+
+  /* Date selection */
+
+  .date-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 7px;
+  }
+
+  .date-card {
+    min-width: 0;
+    min-height: 112px;
+    padding: 9px 3px;
+  }
+
+  .date-number {
+    font-size: 23px;
+  }
+
+  .date-availability {
+    max-width: 100%;
+    font-size: 8px;
+    text-align: center;
+    overflow-wrap: anywhere;
+  }
+
+  /* Time slots */
+
+  .slot-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+
+  .slot-card {
+    min-height: 72px;
+    padding: 10px 5px;
+  }
+
+  .slot-time {
+    font-size: 13px;
+  }
+
+  .slot-legend {
+    gap: 10px;
+  }
+
+  .slot-legend span {
+    font-size: 10px;
+  }
+
+  /* Progress tracker */
+
+  .booking-progress {
+    padding: 18px 14px;
+  }
+
+  .progress-steps {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 5px;
+  }
+
+  .progress-step {
+    min-width: 0;
+  }
+
+  .progress-step-copy {
+    width: 100%;
+  }
+
+  .progress-step-label {
+    overflow-wrap: anywhere;
+  }
+
+  .progress-step-description {
+    white-space: normal;
+    line-height: 1.35;
+  }
+
+  /* Customer form */
+
+  .customer-form {
+    gap: 17px;
+  }
+
+  .input-wrapper {
+    min-height: 52px;
+  }
+
+  .input-wrapper input {
+    font-size: 16px;
+  }
+
+  /* Prevent iOS input zoom and improve readability */
+
+  .form-field input {
+    font-size: 16px;
+  }
+
+  /* Booking summary */
+
+  .booking-summary {
+    padding: 18px 15px;
+  }
+
+  .summary-row {
+    gap: 10px;
+  }
+
+  .summary-label {
+    min-width: 0;
+    font-size: 12px;
+  }
+
+  .summary-row > strong {
+    overflow-wrap: anywhere;
+  }
+
+  .pricing-total {
+    gap: 8px;
+    padding: 13px;
+  }
+
+  .total-amount {
+    font-size: 21px;
+  }
+
+  /* Primary actions */
+
+  .confirm-booking-button,
+  .new-booking-button,
+  .error-primary-button,
+  .error-secondary-button {
+    min-height: 52px;
+    width: 100%;
+  }
+
+  /* Booking history */
+
+  .booking-history-section {
+    padding: 17px 13px;
+  }
+
+  .history-booking-main {
+    flex-wrap: wrap;
+  }
+
+  .history-booking-price {
+    align-items: flex-start;
+  }
+
+  .history-booking-meta {
+    gap: 11px;
+  }
+
+  .history-booking-details > div {
+    grid-template-columns: 18px minmax(0, 1fr);
+    gap: 7px;
+  }
+
+  .history-booking-details > div strong {
+    grid-column: 2;
+    text-align: left;
+  }
+
+  .history-booking-details .history-detail-total {
+    grid-template-columns: 1fr auto;
+  }
+
+  /* Success and error pages */
+
+  .success-page {
+    padding: 22px 12px;
+  }
+
+  .success-card {
+    padding: 23px 15px;
+  }
+
+  .success-total strong {
+    font-size: 21px;
+  }
+
+  .booking-error {
+    padding: 19px 15px;
+  }
+
+  /* Footer */
+
+  .footer-inner {
+    padding-inline: 12px;
+  }
+}
+
+/* Compact phones — 360px and below */
+
+@media (max-width: 380px) {
+  .container {
+    width: calc(100% - 24px);
+  }
+
+  .header-location {
+    font-size: 9px;
+  }
+
+  .brand-name {
+    font-size: 16px;
+  }
+
+  .brand-icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .brand-caption {
+    font-size: 7px;
+  }
+
+  .hero-section {
+    padding: 22px 16px;
+  }
+
+  .hero-copy h1 {
+    font-size: 29px;
+  }
+
+  .hero-trust span {
+    padding: 6px 7px;
+    font-size: 8px;
+  }
+
+  .booking-section {
+    padding: 17px 12px;
+  }
+
+  .service-card {
+    min-height: 143px;
+    padding: 11px 9px;
+  }
+
+  .service-name {
+    font-size: 11px;
+  }
+
+  .service-price {
+    font-size: 13px;
+  }
+
+  .date-card {
+    min-height: 105px;
+  }
+
+  .date-number {
+    font-size: 21px;
+  }
+
+  .progress-step-icon {
+    width: 31px;
+    height: 31px;
+  }
+
+  .progress-step-label {
+    font-size: 9px;
+  }
+
+  .progress-count {
+    font-size: 8px;
+  }
+
+  .summary-heading h2 {
+    font-size: 16px;
+  }
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

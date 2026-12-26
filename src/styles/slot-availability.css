@@ -1,0 +1,95 @@
+
+.slot-availability-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.slot-availability-indicator,
+.slot-booked-count {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.slot-availability-indicator {
+  color: #16865b;
+}
+
+.slot-booked-count {
+  color: #8b91a1;
+}
+
+.slot-selection-feedback {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 15px;
+  padding: 11px 13px;
+  border-radius: 10px;
+  background: #edf9f2;
+  color: #16865b;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.slot-legend {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin-top: 18px;
+  padding-top: 15px;
+  border-top: 1px solid var(--border);
+}
+
+.slot-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--text-muted);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.legend-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.legend-available {
+  background: #25a66a;
+}
+
+.legend-selected {
+  background: #4058db;
+}
+
+.legend-booked {
+  background: #b7bdc9;
+}
+
+.slot-card:focus-visible {
+  outline: 3px solid rgba(64, 88, 219, 0.35);
+  outline-offset: 3px;
+}
+
+.slot-card:disabled {
+  cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+  .slot-legend {
+    gap: 12px;
+  }
+
+  .slot-legend span {
+    font-size: 10px;
+  }
+}

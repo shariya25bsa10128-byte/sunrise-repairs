@@ -1,0 +1,245 @@
+
+.technician-assignment {
+  margin-top: 20px;
+  padding: 22px;
+  border: 1px solid #e9edf4;
+  border-radius: 18px;
+  background: linear-gradient(145deg, #fffdfa, #ffffff 65%);
+}
+
+.technician-assignment-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.technician-heading-icon {
+  display: grid;
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  place-items: center;
+  border-radius: 13px;
+  color: #d97706;
+  background: #fff3df;
+}
+
+.technician-assignment-heading h4 {
+  margin: 0 0 4px;
+  color: #202b3d;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.technician-assignment-heading p {
+  margin: 0;
+  color: #8792a3;
+  font-size: 12px;
+}
+
+.technician-profile {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 17px;
+  border: 1px solid #edf0f5;
+  border-radius: 14px;
+  background: #fff;
+}
+
+.technician-avatar {
+  display: grid;
+  width: 58px;
+  height: 58px;
+  flex-shrink: 0;
+  place-items: center;
+  border-radius: 17px;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.technician-avatar-blue {
+  color: #3569bd;
+  background: #eaf2ff;
+}
+
+.technician-avatar-purple {
+  color: #7951b5;
+  background: #f2ebff;
+}
+
+.technician-avatar-green {
+  color: #26865a;
+  background: #e8f7ee;
+}
+
+.technician-profile-info {
+  min-width: 0;
+}
+
+.technician-name-row {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.technician-name-row h5 {
+  margin: 0;
+  color: #253247;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.technician-name-row svg {
+  flex-shrink: 0;
+  color: #299b67;
+}
+
+.technician-profile-info > p {
+  margin: 5px 0;
+  color: #8490a2;
+  font-size: 12px;
+}
+
+.technician-rating {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #d99221;
+  font-size: 11px;
+}
+
+.technician-rating strong {
+  color: #39465a;
+}
+
+.technician-rating span {
+  color: #98a1af;
+}
+
+.technician-status-card {
+  margin-top: 14px;
+  padding: 14px;
+  border: 1px solid #e7f0e9;
+  border-radius: 12px;
+  background: #f8fcf8;
+}
+
+.technician-status-indicator {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+}
+
+.technician-status-indicator > span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #d99a2b;
+}
+
+.technician-status-completed > span {
+  background: #279b62;
+}
+
+.technician-status-indicator strong {
+  color: #287a4d;
+}
+
+.technician-status-scheduled strong {
+  color: #a96c16;
+}
+
+.technician-status-card > p {
+  margin: 7px 0 0;
+  color: #8792a3;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.technician-information-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.technician-information-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #edf0f5;
+  border-radius: 11px;
+  background: #fff;
+}
+
+.technician-information-item > svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: #d18a28;
+}
+
+.technician-information-item div {
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+}
+
+.technician-information-item span {
+  color: #98a1af;
+  font-size: 10px;
+}
+
+.technician-information-item strong {
+  overflow-wrap: anywhere;
+  color: #354258;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.technician-demo-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 15px;
+  padding: 11px;
+  border-radius: 10px;
+  color: #8a744e;
+  background: #fff8ec;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.technician-demo-note svg {
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+@media (max-width: 600px) {
+  .technician-assignment {
+    padding: 17px 14px;
+    border-radius: 15px;
+  }
+
+  .technician-assignment-heading h4 {
+    font-size: 15px;
+  }
+
+  .technician-information-grid {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+
+  .technician-profile {
+    padding: 13px;
+  }
+
+  .technician-avatar {
+    width: 51px;
+    height: 51px;
+  }
+}

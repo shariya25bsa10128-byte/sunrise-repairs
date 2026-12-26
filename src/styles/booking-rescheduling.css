@@ -1,0 +1,235 @@
+
+.history-reschedule-area {
+  margin-top: 16px;
+}
+
+.history-reschedule-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 12px 15px;
+  color: #a66a19;
+  background: #fff5e8;
+  border: 1px solid #f2dfc4;
+  border-radius: 11px;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.history-reschedule-button:hover {
+  background: #ffecd2;
+  border-color: #e9c58e;
+}
+
+.history-rescheduled-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 10px;
+  padding: 6px 10px;
+  color: #5470b5;
+  background: #eef2ff;
+  border-radius: 7px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.reschedule-editor {
+  margin-top: 12px;
+  padding: 16px;
+  background: #fffaf3;
+  border: 1px solid #f0dfc7;
+  border-radius: 13px;
+}
+
+.reschedule-editor-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.reschedule-editor-heading > div {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #a66a19;
+}
+
+.reschedule-editor-heading strong {
+  color: #263247;
+  font-size: 13px;
+}
+
+.reschedule-editor-heading button {
+  width: 29px;
+  height: 29px;
+  display: grid;
+  place-items: center;
+  color: #788294;
+  background: #ffffff;
+  border: 1px solid #e8eaf0;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.reschedule-current {
+  margin: 12px 0 17px;
+  color: #778195;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.reschedule-editor > label,
+.reschedule-slot-label {
+  display: block;
+  margin-bottom: 8px;
+  color: #344054;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.reschedule-editor > select {
+  width: 100%;
+  min-height: 43px;
+  padding: 0 12px;
+  color: #263247;
+  background: #ffffff;
+  border: 1px solid #dfe4ec;
+  border-radius: 9px;
+  font: inherit;
+  font-size: 12px;
+  outline: none;
+}
+
+.reschedule-editor > select:focus {
+  border-color: #d99a42;
+  box-shadow: 0 0 0 3px rgba(217, 154, 66, 0.12);
+}
+
+.reschedule-slot-label {
+  margin-top: 17px;
+}
+
+.reschedule-slot-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
+}
+
+.reschedule-slot-grid button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 41px;
+  padding: 8px;
+  color: #536178;
+  background: #ffffff;
+  border: 1px solid #e0e5ed;
+  border-radius: 9px;
+  font: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.18s ease;
+}
+
+.reschedule-slot-grid button:hover:not(:disabled) {
+  color: #a66a19;
+  border-color: #e5bd80;
+  background: #fff7eb;
+}
+
+.reschedule-slot-grid button.reschedule-slot-selected {
+  color: #ffffff;
+  background: #c58a38;
+  border-color: #c58a38;
+}
+
+.reschedule-slot-grid button:disabled {
+  color: #aeb5c0;
+  background: #f0f2f5;
+  border-style: dashed;
+  cursor: not-allowed;
+}
+
+.reschedule-no-slots {
+  padding: 12px;
+  color: #8b6a3c;
+  background: #fff3df;
+  border-radius: 9px;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.reschedule-error {
+  margin: 12px 0 0;
+  padding: 9px 11px;
+  color: #bd4141;
+  background: #fff0f0;
+  border-radius: 8px;
+  font-size: 11px;
+}
+
+.reschedule-actions {
+  display: flex;
+  gap: 9px;
+  margin-top: 17px;
+}
+
+.reschedule-actions button {
+  flex: 1;
+  min-height: 41px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 9px;
+  border-radius: 9px;
+  font: inherit;
+  font-size: 10px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.reschedule-cancel-action {
+  color: #647086;
+  background: #ffffff;
+  border: 1px solid #dfe4ec;
+}
+
+.reschedule-confirm-action {
+  color: #ffffff;
+  background: #c58a38;
+  border: 1px solid #c58a38;
+}
+
+.reschedule-confirm-action:hover:not(:disabled) {
+  background: #a97125;
+}
+
+.reschedule-confirm-action:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+@media (max-width: 420px) {
+  .reschedule-editor {
+    padding: 12px;
+  }
+
+  .reschedule-actions {
+    flex-direction: column;
+  }
+
+  .reschedule-actions button {
+    width: 100%;
+    min-height: 43px;
+  }
+}

@@ -1,0 +1,40 @@
+
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm;
+  }
+
+  body * {
+    visibility: hidden !important;
+  }
+
+  #booking-invoice,
+  #booking-invoice * {
+    visibility: visible !important;
+  }
+
+  #booking-invoice {
+    position: absolute !important;
+    top: 0;
+    left: 0;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+  }
+
+  .invoice-reference-actions,
+  .confirmation-hero,
+  .confirmation-actions,
+  .new-booking-button,
+  .confirmation-footer-note,
+  .site-footer,
+  .notification-toolbar,
+  header {
+    display: none !important;
+  }
+}

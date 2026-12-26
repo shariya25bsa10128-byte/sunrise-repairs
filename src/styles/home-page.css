@@ -1,0 +1,590 @@
+/* =========================================
+   SUNRISE REPAIRS — HOME PAGE
+   Shared Midnight Orange Design System
+========================================= */
+
+.home-page {
+  overflow: hidden;
+  color: var(--text);
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.home-hero {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: center;
+  gap: 40px;
+  min-height: 480px;
+  padding-top: 55px;
+  padding-bottom: 55px;
+}
+
+.home-hero-content {
+  max-width: 620px;
+}
+
+.home-eyebrow,
+.home-section-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--brand-primary);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.home-eyebrow {
+  padding: 9px 13px;
+  border: 1px solid var(--border);
+  border-radius: 30px;
+  background: var(--primary-soft);
+}
+
+.home-hero-content h1 {
+  margin: 23px 0 17px;
+  color: var(--text);
+  font-family: Manrope, sans-serif;
+  font-size: clamp(37px, 5vw, 58px);
+  font-weight: 800;
+  line-height: 1.13;
+  letter-spacing: -2px;
+}
+
+.home-hero-content h1 span {
+  color: var(--brand-primary);
+}
+
+.home-hero-content > p {
+  max-width: 500px;
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+.home-hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  flex-wrap: wrap;
+  margin-top: 29px;
+}
+
+/* Buttons */
+
+.home-primary-button,
+.home-secondary-button,
+.home-cta-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 49px;
+  padding: 0 20px;
+  border-radius: 11px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 800;
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.home-primary-button,
+.home-cta-button {
+  background: var(--brand-primary);
+  color: #211810;
+  box-shadow: 0 8px 20px color-mix(in srgb, var(--brand-primary) 20%, transparent);
+}
+
+.home-primary-button:hover,
+.home-cta-button:hover {
+  background: var(--brand-primary-dark);
+  transform: translateY(-2px);
+}
+
+.home-secondary-button {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+}
+
+.home-secondary-button:hover {
+  background: var(--surface-secondary);
+}
+
+.home-trust-points {
+  display: flex;
+  align-items: center;
+  gap: 19px;
+  flex-wrap: wrap;
+  margin-top: 29px;
+}
+
+.home-trust-points span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-muted);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.home-trust-points svg {
+  color: var(--color-success);
+}
+
+/* =========================================
+   HERO ILLUSTRATION
+========================================= */
+
+.home-hero-art {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 350px;
+  border: 1px solid var(--border);
+  border-radius: 35px;
+  background:
+    radial-gradient(
+      circle at 50% 45%,
+      var(--surface) 0,
+      var(--primary-soft) 65%,
+      var(--surface-secondary) 100%
+    );
+}
+
+.home-art-circle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 215px;
+  height: 215px;
+  border: 1px solid color-mix(in srgb, var(--brand-primary) 20%, transparent);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--brand-primary);
+  box-shadow: var(--shadow-elevated);
+}
+
+.home-art-card {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 13px 15px;
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  background: var(--surface);
+  box-shadow: var(--shadow-card);
+}
+
+.home-art-card svg {
+  flex-shrink: 0;
+  color: var(--brand-primary);
+}
+
+.home-art-card div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.home-art-card strong {
+  color: var(--text);
+  font-size: 11px;
+}
+
+.home-art-card span {
+  color: var(--text-muted);
+  font-size: 9px;
+}
+
+.home-art-card-one {
+  top: 49px;
+  left: -24px;
+}
+
+.home-art-card-two {
+  right: -20px;
+  bottom: 53px;
+}
+
+.home-art-dot {
+  position: absolute;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: var(--color-warning);
+}
+
+.home-art-dot-one {
+  top: 43px;
+  right: 72px;
+}
+
+.home-art-dot-two {
+  bottom: 43px;
+  left: 66px;
+  background: var(--color-success);
+}
+
+/* =========================================
+   SECTION HEADINGS
+========================================= */
+
+.home-section-heading {
+  max-width: 650px;
+  margin: 0 auto 38px;
+  text-align: center;
+}
+
+.home-section-heading h2 {
+  margin: 12px 0 10px;
+  color: var(--text);
+  font-family: Manrope, sans-serif;
+  font-size: clamp(25px, 3vw, 34px);
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.home-section-heading > p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   SERVICES
+========================================= */
+
+.home-services-section {
+  padding: 70px 0;
+  background: var(--surface);
+}
+
+.home-service-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.home-service-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 22px 19px;
+  border: 1px solid var(--border);
+  border-radius: 17px;
+  background: var(--surface);
+  text-decoration: none;
+  box-shadow: var(--shadow-card);
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.home-service-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--brand-primary);
+  box-shadow: var(--shadow-elevated);
+}
+
+.home-service-icon,
+.home-benefit-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 49px;
+  height: 49px;
+  border-radius: 13px;
+  background: var(--primary-soft);
+  color: var(--brand-primary);
+}
+
+.home-service-card h3 {
+  margin: 20px 0 8px;
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.home-service-card > p {
+  min-height: 43px;
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.home-service-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 22px;
+  padding-top: 15px;
+  border-top: 1px solid var(--border);
+  color: var(--brand-primary);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.home-service-note {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 26px;
+  color: var(--text-muted);
+  font-size: 11px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+.home-service-note svg {
+  flex-shrink: 0;
+  color: var(--color-success);
+}
+
+/* =========================================
+   BENEFITS
+========================================= */
+
+.home-benefits-section {
+  padding: 75px 0;
+  background: var(--color-background);
+}
+
+.home-benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 19px;
+}
+
+.home-benefit-card {
+  padding: 25px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--surface);
+  box-shadow: var(--shadow-card);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.home-benefit-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-elevated);
+}
+
+.home-benefit-card h3 {
+  margin: 18px 0 8px;
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.home-benefit-card p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   CALL TO ACTION
+========================================= */
+
+.home-cta-section {
+  margin-top: 10px;
+  margin-bottom: 65px;
+  padding: 48px 24px;
+  border: 1px solid color-mix(in srgb, var(--brand-primary) 25%, var(--border));
+  border-radius: 23px;
+  background:
+    radial-gradient(
+      circle at 90% 10%,
+      color-mix(in srgb, #ffffff 12%, transparent),
+      transparent 30%
+    ),
+    linear-gradient(
+      120deg,
+      var(--brand-primary-dark),
+      var(--brand-primary)
+    );
+  color: #211810;
+  text-align: center;
+  box-shadow: var(--shadow-elevated);
+}
+
+.home-cta-content > span {
+  color: color-mix(in srgb, #211810 75%, transparent);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.home-cta-content h2 {
+  margin: 13px 0 10px;
+  color: #211810;
+  font-family: Manrope, sans-serif;
+  font-size: clamp(25px, 4vw, 35px);
+  font-weight: 800;
+}
+
+.home-cta-content p {
+  max-width: 490px;
+  margin: 0 auto;
+  color: color-mix(in srgb, #211810 80%, transparent);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.home-cta-button {
+  margin-top: 23px;
+  background: #ffffff;
+  color: #252832;
+}
+
+.home-cta-button:hover {
+  background: #fff3e9;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+  .home-hero {
+    grid-template-columns: 1fr 0.8fr;
+    gap: 22px;
+  }
+
+  .home-service-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .home-hero {
+    grid-template-columns: 1fr;
+    gap: 34px;
+    padding-top: 38px;
+    padding-bottom: 42px;
+  }
+
+  .home-hero-content h1 {
+    font-size: 39px;
+    letter-spacing: -1.5px;
+  }
+
+  .home-hero-art {
+    min-height: 280px;
+    margin: 0 13px;
+  }
+
+  .home-art-circle {
+    width: 165px;
+    height: 165px;
+  }
+
+  .home-art-circle svg {
+    width: 78px;
+    height: 78px;
+  }
+
+  .home-art-card-one {
+    left: -10px;
+  }
+
+  .home-art-card-two {
+    right: -10px;
+  }
+
+  .home-services-section,
+  .home-benefits-section {
+    padding: 53px 0;
+  }
+
+  .home-benefits-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-cta-section {
+    width: calc(100% - 28px);
+    margin-bottom: 40px;
+    padding: 37px 17px;
+  }
+}
+
+@media (max-width: 380px) {
+  .home-hero-content h1 {
+    font-size: 33px;
+  }
+
+  .home-hero-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .home-primary-button,
+  .home-secondary-button {
+    width: 100%;
+  }
+
+  .home-trust-points {
+    gap: 10px;
+  }
+
+  .home-service-card {
+    padding: 16px 12px;
+  }
+
+  .home-service-card h3 {
+    font-size: 13px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-primary-button,
+  .home-secondary-button,
+  .home-cta-button,
+  .home-service-card,
+  .home-benefit-card {
+    transition: none;
+  }
+}
+
+/* =========================================
+   HERO - SHARED THEME COLORS
+========================================= */
+
+.home-eyebrow {
+  color: var(--brand-primary);
+  background: var(--primary-soft);
+}
+
+.home-eyebrow svg {
+  color: var(--brand-primary);
+}
+
+.home-hero-content h1 span {
+  color: var(--brand-primary);
+}
+
+.home-trust-points span {
+  color: var(--text-muted);
+}
+
+.home-trust-points svg {
+  color: var(--brand-primary);
+}
