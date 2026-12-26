@@ -235,7 +235,7 @@ The screen recording demonstrates the Sunrise Repairs application, its booking e
 
 ## Author
 
-**Sunrise Repairs — Frontend Development Assessment Project**
+**Sunrise Repairs - Frontend Development Assessment Project**
 
 This is a fictional practice project developed for assessment purposes. Sunrise Repairs is not a real business.
 
