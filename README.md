@@ -192,11 +192,11 @@ All project code was reviewed and integrated into the application by the develop
 
 ## Development Time
 
-**Actual time spent:** [36 hour]
+**Actual time spent:** 36 hours
 
 ## Project Demonstration
 
-**Screen recording:** [Add your 2–3 minute recording link here.]
+**Screen recording:** https://drive.google.com/file/d/1Hgt0yn4CX-QxcyOn2J9rbU-BbSTVtMDr/view?usp=drivesdk
 
 The recording will demonstrate the booking experience and explain an important part of the application's implementation.
 
