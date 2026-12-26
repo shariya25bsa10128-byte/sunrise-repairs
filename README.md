@@ -1,4 +1,4 @@
-# ☀️ Sunrise Repairs
+#  Sunrise Repairs
 
 **A modern, responsive home appliance repair booking platform built with React and Vite.**
 
@@ -6,7 +6,7 @@ Book reliable home appliance repair services through a simple, convenient digita
 
 🌐 **Live Demo:** https://sunriserepairs.netlify.app/
 
-📦 **GitHub Repository:** https://github.com/shariya25bsa10128-byte/sunrise-repairs
+ **GitHub Repository:** https://github.com/shariya25bsa10128-byte/sunrise-repairs
 
 ---
 
@@ -20,14 +20,14 @@ Customers can select an appliance, choose an appointment date and time, enter th
 
 ### Supported Services
 
-- ❄️ Air Conditioner Repair
-- 🧊 Refrigerator Repair
-- 🧺 Washing Machine Repair
-- 🚿 Geyser Repair
+-  Air Conditioner Repair
+-  Refrigerator Repair
+-  Washing Machine Repair
+-  Geyser Repair
 
 ---
 
-## ✨ Key Features
+##  Key Features
 
 ### 1. Customer Booking System
 - Appliance service selection.
@@ -69,7 +69,7 @@ Customers can select an appliance, choose an appointment date and time, enter th
 
 ---
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 | Technology | Purpose |
 |---|---|
@@ -83,7 +83,7 @@ Customers can select an appliance, choose an appointment date and time, enter th
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 sunrise-repairs/
@@ -158,7 +158,7 @@ npm run preview
 
 ---
 
-## 📊 Booking Data & Simulation
+##  Booking Data & Simulation
 
 The application retrieves service and appointment information from:
 
@@ -178,7 +178,7 @@ This allows the application to demonstrate loading, failure, retry and empty-sta
 
 ---
 
-## ⚠️ Limitations
+##  Limitations
 
 Sunrise Repairs is a frontend assessment demonstration rather than a production-ready booking platform.
 
@@ -194,7 +194,7 @@ Sunrise Repairs is a frontend assessment demonstration rather than a production-
 
 ---
 
-## 🤖 AI Usage Disclosure
+##  AI Usage Disclosure
 
 AI assistance was used during development and is disclosed in accordance with the assessment requirements.
 
@@ -213,7 +213,7 @@ All generated code and assets were reviewed and integrated into the project by t
 
 ---
 
-## 🎥 Project Demonstration
+##  Project Demonstration
 
 **Live Website:** https://sunriserepairs.netlify.app/
 
@@ -223,13 +223,13 @@ The demonstration will cover the booking workflow, appointment availability, err
 
 ---
 
-## ⏱️ Development Time
+##  Development Time
 
 **Actual development time:** [Enter actual hours]
 
 ---
 
-## 👩‍💻 Author
+##  Author
 
 **Sunrise Repairs — Frontend Development Assessment Project**
 
