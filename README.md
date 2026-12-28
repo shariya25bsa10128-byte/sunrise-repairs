@@ -224,7 +224,7 @@ The developer reviewed, integrated, and tested the resulting implementation as p
 
 ## Development Time
 
-**Actual development time: 36 hours**
+**Actual development time: 	6–8 hours**
 
 ## Project Demonstration
 
